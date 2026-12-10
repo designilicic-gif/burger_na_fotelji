@@ -32,22 +32,14 @@
     reveals.forEach(el => el.classList.add('is-in'));
   }
 
-  // Meni: aktivni tab prema sekciji na ekranu
-  const tabs = document.querySelectorAll('.menu-tabs a');
-  if (tabs.length) {
-    const byId = new Map([...tabs].map(t => [t.getAttribute('href').slice(1), t]));
-    const spy = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        tabs.forEach(t => t.classList.remove('is-active'));
-        const tab = byId.get(e.target.id);
-        if (tab) {
-          tab.classList.add('is-active');
-          tab.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
-        }
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    byId.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
+  // Početna: današnje radno vreme (0 = nedelja)
+  const HOURS = { 0: '23:30', 1: null, 2: '22:30', 3: '22:30', 4: '22:30', 5: '23:30', 6: '23:30' };
+  const today = document.querySelector('[data-today]');
+  if (today) {
+    const close = HOURS[new Date().getDay()];
+    today.innerHTML = close
+      ? `<strong>Danas 12 – ${close}h</strong>Ponedeljkom ne radimo`
+      : `<strong>Danas ne radimo</strong>Vidimo se sutra od 12h`;
   }
 
   // Galerija: lightbox

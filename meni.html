@@ -38,122 +38,20 @@
 <section class="page-hero">
   <div class="wrap">
     <h1 class="display">Meni <em>za fotelju.</em></h1>
-    <p class="lead">Burgeri, prilozi, domaći sosovi i hladna pića. Sve pečeno po porudžbini. <span class="demo-note">Primer — zameniti pravim menijem i cenama</span></p>
+    <p class="lead">Burgeri, smash burgeri, combo ponuda i karta pića — sve što se služi u salonu.</p>
+    <div class="menu-switch" role="tablist" aria-label="Izbor karte">
+      <button type="button" role="tab" data-view="hrana" aria-selected="true">Meni</button>
+      <button type="button" role="tab" data-view="pica" aria-selected="false">Karta pića</button>
+    </div>
   </div>
 </section>
-<nav class="menu-tabs" aria-label="Kategorije menija">
-  <div class="wrap">
-    <a href="#burgeri">Burgeri</a>
-    <a href="#prilozi">Prilozi</a>
-    <a href="#sosovi">Sosovi</a>
-    <a href="#pica">Pića</a>
-  </div>
+<nav class="menu-tabs" aria-label="Kategorije">
+  <div class="wrap" data-menu-tabs></div>
 </nav>
-<div class="marble-bg">
-  <section class="menu-section" id="burgeri">
-    <div class="wrap">
-      <div class="menu-section-head reveal"><span class="num">01</span><h2>Burgeri</h2><p>Sva mesa pečemo na ploči, po porudžbini.</p></div>
-      <ul class="menu-list">
-        <li class="menu-item reveal">
-          <div class="row"><h3>Klasik</h3><span class="dots"></span><span class="price">690<small>RSD</small></span></div>
-          <p>Junetina 150 g, cheddar, kiseli krastavac, luk, kućni sos</p>
-        </li>
-        <li class="menu-item reveal">
-          <div class="row"><h3>Cheeseburger</h3><span class="dots"></span><span class="price">720<small>RSD</small></span></div>
-          <p>Junetina 150 g, dupli cheddar, kečap, senf</p>
-        </li>
-        <li class="menu-item reveal">
-          <div class="row"><h3>Dupli Smash<span class="badge">Najtraženiji</span></h3><span class="dots"></span><span class="price">890<small>RSD</small></span></div>
-          <p>2 × smash junetina, dupli cheddar, karamelizovan luk, burger sos</p>
-        </li>
-        <li class="menu-item reveal">
-          <div class="row"><h3>Salon<span class="badge">Specijal</span></h3><span class="dots"></span><span class="price">990<small>RSD</small></span></div>
-          <p>Junetina 200 g, slanina, jaje, dimljeni sir, BBQ sos, rukola</p>
-        </li>
-        <li class="menu-item reveal">
-          <div class="row"><h3>Chicken Crispy</h3><span class="dots"></span><span class="price">720<small>RSD</small></span></div>
-          <p>Pohovana piletina, coleslaw, majonez sa limunom</p>
-        </li>
-        <li class="menu-item reveal">
-          <div class="row"><h3>Veggie Fotelja</h3><span class="dots"></span><span class="price">690<small>RSD</small></span></div>
-          <p>Pljeskavica od povrća, avokado krem, paradajz, rukola</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="menu-section" id="prilozi">
-    <div class="wrap">
-      <div class="menu-section-head reveal"><span class="num">02</span><h2>Prilozi</h2><p>Jer burger nikad ne sedi sam.</p></div>
-      <ul class="menu-list">
-        <li class="menu-item reveal">
-          <div class="row"><h3>Pomfrit</h3><span class="dots"></span><span class="price">250<small>RSD</small></span></div>
-          <p>Hrskav, sa morskom solju</p>
-        </li>
-        <li class="menu-item reveal">
-          <div class="row"><h3>Pomfrit sa sirom</h3><span class="dots"></span><span class="price">390<small>RSD</small></span></div>
-          <p>Pomfrit preliven cheddar sosom i slaninom</p>
-        </li>
-        <li class="menu-item reveal">
-          <div class="row"><h3>Onion rings</h3><span class="dots"></span><span class="price">350<small>RSD</small></span></div>
-          <p>Pohovani kolutići luka, 8 kom</p>
-        </li>
-        <li class="menu-item reveal">
-          <div class="row"><h3>Pileći štapići</h3><span class="dots"></span><span class="price">490<small>RSD</small></span></div>
-          <p>Hrskava piletina, 6 kom, uz sos po izboru</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="menu-section" id="sosovi">
-    <div class="wrap">
-      <div class="menu-section-head reveal"><span class="num">03</span><h2>Sosovi</h2><p>Domaći, pravimo ih svaki dan.</p></div>
-      <ul class="menu-list">
-        <li class="menu-item reveal">
-          <div class="row"><h3>Kućni sos</h3><span class="dots"></span><span class="price">90<small>RSD</small></span></div>
-          <p>Tajni recept salona</p>
-        </li>
-        <li class="menu-item reveal">
-          <div class="row"><h3>BBQ</h3><span class="dots"></span><span class="price">90<small>RSD</small></span></div>
-          <p>Dimljen, blago sladak</p>
-        </li>
-        <li class="menu-item reveal">
-          <div class="row"><h3>Tartar</h3><span class="dots"></span><span class="price">90<small>RSD</small></span></div>
-          <p>Kiseli krastavci, kapar, začinsko bilje</p>
-        </li>
-        <li class="menu-item reveal">
-          <div class="row"><h3>Ljuti chili</h3><span class="dots"></span><span class="price">90<small>RSD</small></span></div>
-          <p>Za one koji ne sede mirno</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="menu-section" id="pica">
-    <div class="wrap">
-      <div class="menu-section-head reveal"><span class="num">04</span><h2>Pića</h2><p>Hladno, za uz burger.</p></div>
-      <ul class="menu-list">
-        <li class="menu-item reveal">
-          <div class="row"><h3>Coca-Cola 0,33 l</h3><span class="dots"></span><span class="price">220<small>RSD</small></span></div>
-          <p>Coca-Cola, Zero, Fanta, Sprite</p>
-        </li>
-        <li class="menu-item reveal">
-          <div class="row"><h3>Limunada</h3><span class="dots"></span><span class="price">280<small>RSD</small></span></div>
-          <p>Domaća, sa mentom</p>
-        </li>
-        <li class="menu-item reveal">
-          <div class="row"><h3>Pivo 0,5 l</h3><span class="dots"></span><span class="price">320<small>RSD</small></span></div>
-          <p>Točeno, pitajte za ponudu</p>
-        </li>
-        <li class="menu-item reveal">
-          <div class="row"><h3>Kisela / negazirana voda</h3><span class="dots"></span><span class="price">160<small>RSD</small></span></div>
-          <p>0,5 l</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
+<div class="marble-bg menu-body">
+  <div class="wrap menu-grid" data-menu-content aria-live="polite">
+    <p class="menu-status">Učitavam meni…</p>
+  </div>
   <div class="menu-cta wrap reveal">
     <p>Gladan, a fotelja daleko?</p>
     <a class="btn btn-gold" href="https://wolt.com/sr/srb/subotica/restaurant/burger-na-fotelji" target="_blank" rel="noopener">Poruči na Wolt-u</a>
@@ -175,34 +73,36 @@
       <div>
         <h4>Posetite nas</h4>
         <ul>
-          <li>Ulica i broj, Subotica</li>
-          <li><a href="tel:+381000000000">+381 00 000 0000</a></li>
-          <li><span class="demo-note">Podaci za demo</span></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=Burger+Na+Fotelji+Ivana+Broza+10+Subotica" target="_blank" rel="noopener">Ivana Broza 10<br>24000 Subotica</a></li>
+          <li><a href="tel:+38124520260">024 520260</a></li>
+          <li><a href="tel:+381612101194">+381 61 2101194</a></li>
+          <li><a href="mailto:burgernafotelji@gmail.com">burgernafotelji@gmail.com</a></li>
         </ul>
       </div>
       <div>
         <h4>Radno vreme</h4>
         <ul>
-          <li>Pon – Čet: 10 – 23h</li>
-          <li>Pet – Sub: 10 – 01h</li>
-          <li>Nedelja: 12 – 22h</li>
+          <li>Ponedeljak: zatvoreno</li>
+          <li>Uto – Čet: 12 – 22:30h</li>
+          <li>Pet – Ned: 12 – 23:30h</li>
         </ul>
       </div>
       <div>
         <h4>Pratite nas</h4>
         <ul>
-          <li><a href="#" rel="noopener">Instagram</a></li>
-          <li><a href="#" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/burgernafotelji/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/p/Burger-Na-Fotelji-61594084314293/" target="_blank" rel="noopener">Facebook</a></li>
           <li><a href="https://wolt.com/sr/srb/subotica/restaurant/burger-na-fotelji" target="_blank" rel="noopener">Wolt</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© <span data-year>2026</span> Burger Na Fotelji · Subotica</span>
-      <span>Sedi. Jedi. Ne žuri.</span>
+      <span>Ivana Broza 10, Subotica</span>
     </div>
   </div>
 </footer>
 <script src="assets/js/main.js" defer></script>
+<script src="assets/js/meni.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,174 @@
+{
+  "valuta": "din",
+  "hrana": {
+    "naziv": "Meni",
+    "kategorije": [
+      {
+        "id": "burgeri",
+        "naziv": "Burgeri",
+        "opis": "Klasici salona, u mekoj zemički.",
+        "stavke": [
+          { "naziv": "Classic Burger", "opis": "zemička, juneće meso (130 g), gauda sir, pančeta, paradajz, kiseli krastavci, iceberg, burger sos", "cena": 750, "preporuka": true, "slogan": "Onaj zbog kog dolaziš ponovo" },
+          { "naziv": "Cheddar Mustard Burger", "opis": "zemička, juneće meso (130 g), cheddar sir, kiseli krastavci, ljubičasti luk, iceberg salata i senf sos", "cena": 750 },
+          { "naziv": "BBQ/BNF Pulled Pork", "opis": "zemička, drpana svinjetina (150 g), coleslaw salata, kiseli krastavci, ljubičasti luk i BBQ ili BNF sos", "cena": 800 },
+          { "naziv": "Burger na Fotelji", "opis": "zemička, juneće meso (175 g) sa pančetom i sirom, pulled pork (25 g), paradajz, ljubičasti luk, ljuta papričica, BNF sos", "cena": 900, "oznaka": "Specijal kuće", "preporuka": true, "slogan": "Burger po kom smo dobili ime" }
+        ]
+      },
+      {
+        "id": "smash",
+        "naziv": "Smash burgeri",
+        "opis": "Tanko, hrskavo, u slojevima.",
+        "stavke": [
+          { "naziv": "Double Smash Cheeseburger", "opis": "zemička, 2× juneće meso (75 g × 2), 2× cheddar sir, kiseli krastavci, kečap", "cena": 800, "preporuka": true, "slogan": "Dve pljeskavice, nula kompromisa" },
+          { "naziv": "Triple Smash Cheeseburger", "opis": "zemička, 3× juneće meso (75 g × 3), 3× cheddar sir, kiseli krastavci, kečap", "cena": 900 },
+          { "naziv": "BBQ Smash Burger", "opis": "zemička, 2× juneće meso (75 g × 2), 2× cheddar sir, drpana svinjetina (25 g), ljubičasti luk, BBQ sos", "cena": 850 }
+        ]
+      },
+      {
+        "id": "combo",
+        "naziv": "Combo ponuda",
+        "opis": "Burger, pomfrit i piće — sve u jednom.",
+        "stavke": [
+          { "naziv": "Burger Combo", "opis": "Classic, Cheddar Mustard, Pulled Pork ili Double Smash + mali pomfrit i piće (Coca-Cola, Fanta, Sprite ili voda)", "cena": 1000 },
+          { "naziv": "Burger Combo za dvoje", "opis": "2 burgera iz Combo ponude, veliki pomfrit i 2 pića", "cena": 1850 }
+        ]
+      },
+      {
+        "id": "deciji",
+        "naziv": "Dečiji meni",
+        "stavke": [
+          { "naziv": "Cheeseburger", "opis": "zemička, juneće meso (75 g), cheddar sir, kiseli krastavci, kečap", "cena": 400 },
+          { "naziv": "Cheeseburger meni", "opis": "cheeseburger i mali pomfrit", "cena": 550 }
+        ]
+      },
+      {
+        "id": "dodaci",
+        "naziv": "Dodaci",
+        "stavke": [
+          { "naziv": "Pomfrit — mala (130 g)", "cena": 200 },
+          { "naziv": "Pomfrit — velika (300 g)", "cena": 350 }
+        ]
+      },
+      {
+        "id": "salate",
+        "naziv": "Salate",
+        "opis": "Porcija 150 g",
+        "stavke": [
+          { "naziv": "Kiseli kupus", "cena": 200 },
+          { "naziv": "Coleslaw", "cena": 200 },
+          { "naziv": "Svež krastavac – pavlaka", "cena": 200 }
+        ]
+      },
+      {
+        "id": "sosevi",
+        "naziv": "Sosevi",
+        "opis": "Porcija 50 ml",
+        "stavke": [
+          { "naziv": "Burger sos", "cena": 80 },
+          { "naziv": "Senf sos", "cena": 80 },
+          { "naziv": "BBQ", "cena": 80 },
+          { "naziv": "BNF", "cena": 80 },
+          { "naziv": "Beli luk sos", "cena": 80 },
+          { "naziv": "Majonez", "cena": 50 },
+          { "naziv": "Kečap", "cena": 50 }
+        ]
+      },
+      {
+        "id": "poslastice",
+        "naziv": "Poslastice",
+        "stavke": [
+          { "naziv": "Trobojna mus torta", "cena": 400 }
+        ]
+      },
+      {
+        "id": "ovali",
+        "naziv": "Ovali",
+        "napomena": "Dostupni isključivo uz rezervaciju. Cena zavisi od odabira i količine.",
+        "stavke": []
+      }
+    ]
+  },
+  "pica": {
+    "naziv": "Karta pića",
+    "kategorije": [
+      {
+        "id": "bezalkoholna",
+        "naziv": "Bezalkoholna pića",
+        "stavke": [
+          { "naziv": "Coca-Cola 0,33 l", "cena": 220 },
+          { "naziv": "Coca-Cola Zero 0,33 l", "cena": 220 },
+          { "naziv": "Fanta 0,33 l", "cena": 220 },
+          { "naziv": "Sprite 0,33 l", "cena": 220 },
+          { "naziv": "Domaći ledeni čaj", "cena": 240 },
+          { "naziv": "Domaći sok od zove", "cena": 240 },
+          { "naziv": "Sok od tropskog voća", "cena": 220 },
+          { "naziv": "Cedevita", "cena": 180 }
+        ]
+      },
+      {
+        "id": "vode",
+        "naziv": "Vode",
+        "stavke": [
+          { "naziv": "Rosa 0,33 l", "cena": 170 },
+          { "naziv": "Rosa gazirana 0,33 l", "cena": 170 }
+        ]
+      },
+      {
+        "id": "cedjeni",
+        "naziv": "Sveže ceđeni napici",
+        "stavke": [
+          { "naziv": "Sveža limunada", "cena": 250 },
+          { "naziv": "Sveže ceđena narandža", "cena": 300 }
+        ]
+      },
+      {
+        "id": "kafa",
+        "naziv": "Kafa i čaj",
+        "stavke": [
+          { "naziv": "Espresso", "cena": 180 },
+          { "naziv": "Espresso sa mlekom", "cena": 200 },
+          { "naziv": "Cappuccino", "cena": 220 },
+          { "naziv": "Latte", "cena": 240 },
+          { "naziv": "Ice Latte", "cena": 250 },
+          { "naziv": "Nescafe", "cena": 220 },
+          { "naziv": "Domaća kafa", "cena": 200 },
+          { "naziv": "Izbor čajeva", "cena": 200 }
+        ]
+      },
+      {
+        "id": "piva",
+        "naziv": "Piva",
+        "stavke": [
+          { "naziv": "Zaječarsko", "cena": 270 },
+          { "naziv": "Heineken", "cena": 300 }
+        ]
+      },
+      {
+        "id": "vina",
+        "naziv": "Vina",
+        "stavke": [
+          { "naziv": "Čaša belog vina", "cena": 350 },
+          { "naziv": "Čaša crvenog vina", "cena": 350 }
+        ]
+      },
+      {
+        "id": "kokteli",
+        "naziv": "Kokteli",
+        "stavke": [
+          { "naziv": "Whiskey Sour", "cena": 600 },
+          { "naziv": "Passion Fruit Martini", "cena": 600 },
+          { "naziv": "Garden Cosmopolitan", "cena": 600 }
+        ]
+      },
+      {
+        "id": "zestoka",
+        "naziv": "Žestoka pića",
+        "stavke": [
+          { "naziv": "Jameson Whiskey", "cena": 300 },
+          { "naziv": "Vodka", "cena": 250 },
+          { "naziv": "Domaća rakija", "cena": 300 }
+        ]
+      }
+    ]
+  }
+}

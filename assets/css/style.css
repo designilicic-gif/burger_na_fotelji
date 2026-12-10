@@ -307,7 +307,7 @@ h1, h2, h3 { margin: 0; font-weight: 400; line-height: 1.02; }
 }
 .chair-num { font: italic 400 1rem/1 var(--f-display); color: var(--gold-hi); text-align: center; }
 .is-blush .chair-num { color: var(--ink); opacity: .7; }
-.chair-card h3 { margin: .9rem 0 .2rem; text-align: center; font: 700 clamp(1.8rem, 2.8vw, 2.4rem)/1 var(--f-punch); text-transform: uppercase; }
+.chair-card h3 { margin: .9rem 0 .3rem; text-align: center; font: 700 clamp(1.6rem, 2.3vw, 2rem)/1.05 var(--f-punch); text-transform: uppercase; text-wrap: balance; }
 .chair-card .tag { text-align: center; font: italic 400 1.05rem/1.3 var(--f-display); opacity: .85; }
 .chair-card ul { list-style: none; padding: 0; margin: 1rem 0 1.1rem; display: grid; gap: .45rem; font-size: .95rem; }
 .chair-card li { display: flex; gap: .6rem; align-items: baseline; }
@@ -455,6 +455,49 @@ h1, h2, h3 { margin: 0; font-weight: 400; line-height: 1.02; }
   .menu-section-head p { margin: 0; text-align: left; width: 100%; }
 }
 
+/* Prekidač Meni | Karta pića */
+.menu-switch {
+  display: inline-flex; margin-top: 1.4rem; padding: 5px; gap: 4px;
+  border-radius: 999px; border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent);
+  background: color-mix(in srgb, var(--velvet-900) 70%, transparent);
+}
+.menu-switch button {
+  font: 400 clamp(1.15rem, 2.2vw, 1.45rem)/1 var(--f-display); font-style: italic;
+  color: color-mix(in srgb, var(--cream) 75%, transparent);
+  background: none; border: 0; border-radius: 999px; padding: .75rem 1.5rem; cursor: pointer;
+  transition: background .3s var(--ease), color .3s;
+}
+.menu-switch button:hover { color: var(--cream); }
+.menu-switch button[aria-selected="true"] {
+  color: var(--ink); font-style: normal;
+  background: linear-gradient(180deg, var(--gold-hi), var(--gold) 55%, var(--gold-lo));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.5);
+}
+
+/* Raspored kategorija: velike preko cele širine, kratke (bez opisa) u dve kolone */
+.menu-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 4.5rem; grid-auto-flow: row dense; }
+.menu-grid .menu-section { grid-column: 1 / -1; }
+.menu-grid .menu-section.is-compact { grid-column: auto; }
+.menu-section + .menu-section { border-top: 0; }
+.menu-section { border-bottom: 1px solid color-mix(in srgb, var(--gold) 15%, transparent); }
+.is-compact .menu-list { grid-template-columns: 1fr; gap: .9rem; }
+.is-compact .menu-section-head h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); }
+.is-compact .menu-item h3 { font-size: 1.3rem; }
+.menu-note { margin: 0; font: italic 400 1.2rem/1.45 var(--f-display); color: color-mix(in srgb, var(--cream) 80%, transparent); max-width: 34ch; }
+.menu-status { grid-column: 1 / -1; padding-block: 3rem; text-align: center; font: italic 400 1.2rem var(--f-display); color: color-mix(in srgb, var(--cream) 75%, transparent); }
+.menu-status a { color: var(--gold-hi); }
+@media (max-width: 760px) { .menu-grid { grid-template-columns: 1fr; } .menu-grid .menu-section.is-compact { grid-column: 1 / -1; } }
+
+/* Karta pića dobija ljubičasti ton — kao njihova štampana karta pića */
+.menu-body { transition: background-color .5s; }
+.view-pica .menu-body {
+  background-color: #1a1426;
+  background-image:
+    linear-gradient(115deg, transparent 40%, rgba(255,255,255,.018) 40.6%, transparent 41.4%),
+    radial-gradient(1000px 600px at 90% 0%, rgba(200,163,90,.07), transparent 70%);
+}
+.view-pica .menu-tabs { background: color-mix(in srgb, #1a1426 92%, transparent); }
+
 .menu-cta { text-align: center; padding-block: 2rem 2.5rem; }
 .menu-cta p { font: italic 400 clamp(1.5rem, 3vw, 2.2rem)/1.2 var(--f-display); margin: 0 0 1.6rem; }
 
@@ -595,3 +638,5 @@ h1, h2, h3 { margin: 0; font-weight: 400; line-height: 1.02; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+@media (max-width: 520px) { .footer-top { grid-template-columns: 1fr; gap: 1.8rem; } }

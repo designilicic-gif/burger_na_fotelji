@@ -8,9 +8,14 @@
     toggle.addEventListener('click', () => {
       const open = root.classList.toggle('nav-open');
       toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Zatvori meni' : 'Otvori meni');
     });
     document.querySelectorAll('.nav a').forEach(a =>
-      a.addEventListener('click', () => root.classList.remove('nav-open'))
+      a.addEventListener('click', () => {
+        root.classList.remove('nav-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Otvori meni');
+      })
     );
   }
 
@@ -71,16 +76,6 @@
       if (e.key === 'Escape') close();
       if (e.key === 'ArrowLeft') show(i - 1);
       if (e.key === 'ArrowRight') show(i + 1);
-    });
-  }
-
-  // Kontakt forma (demo — ne šalje stvarno poruku)
-  const form = document.querySelector('.form');
-  if (form) {
-    form.addEventListener('submit', e => {
-      e.preventDefault();
-      form.classList.add('is-sent');
-      form.reset();
     });
   }
 

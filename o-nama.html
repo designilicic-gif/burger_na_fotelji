@@ -30,14 +30,13 @@
       <a href="o-nama.html" aria-current="page">O nama</a>
     </nav>
     <a class="btn btn-gold" href="https://wolt.com/sr/srb/subotica/restaurant/burger-na-fotelji" target="_blank" rel="noopener">Poruči online</a>
-    <button class="nav-toggle" aria-controls="nav" aria-expanded="false"><span></span><span class="visually-hidden">Meni</span></button>
+    <button class="nav-toggle" aria-controls="nav" aria-expanded="false" aria-label="Otvori meni"><span class="bars" aria-hidden="true"></span></button>
   </div>
 </header>
 <main id="sadrzaj">
 
 <section class="page-hero">
   <div class="wrap">
-    <span class="eyebrow">O nama</span>
     <h1 class="display">Brza hrana, <em>spor zalogaj.</em></h1>
     <p class="lead">Priča o tome kako je jedna fotelja postala burger salon. <span class="demo-note">Tekst za demo — dopuniti pravom pričom</span></p>
   </div>
@@ -57,7 +56,7 @@
 <section class="section">
   <div class="wrap">
     <div class="section-head reveal">
-      <div><span class="eyebrow">Kućna pravila</span><h2 class="h2 display">Tri stvari <em>koje ne menjamo.</em></h2></div>
+      <div><h2 class="h2 display">Tri stvari <em>koje ne menjamo.</em></h2></div>
     </div>
     <div class="values">
       <div class="value reveal"><span class="n">01</span><h3>Sveže meso</h3><p>Mlevemo i pečemo po porudžbini. Nikad unapred, nikad iz zamrzivača.</p></div>
@@ -70,20 +69,23 @@
 <div class="slats" aria-hidden="true"></div>
 <section class="section marble-bg" id="kontakt">
   <div class="wrap contact-grid">
-    <form class="form reveal" action="#" method="post">
-      <div><span class="eyebrow">Kontakt</span><h2 class="h2 display">Piši <em>salonu.</em></h2></div>
-      <p class="form-note">Rezervacija za društvo, rođendan ili pitanje o meniju — javi se.</p>
-      <div class="field"><label for="ime">Ime</label><input id="ime" name="ime" autocomplete="name" required></div>
-      <div class="field"><label for="tel">Telefon ili email</label><input id="tel" name="kontakt" required></div>
-      <div class="field"><label for="poruka">Poruka</label><textarea id="poruka" name="poruka" required></textarea></div>
-      <div><button class="btn btn-gold" type="submit">Pošalji poruku</button></div>
-      <p class="form-success" role="status">Hvala! Poruka je primljena, javljamo se uskoro. <span class="demo-note">Demo — ne šalje se stvarno</span></p>
-    </form>
+    <div class="contact-card reveal">
+      <h2 class="h2 display">Svrati <em>u salon.</em></h2>
+      <dl class="contact-list">
+        <div><dt>Adresa</dt><dd>Ulica i broj, 24000 Subotica</dd></div>
+        <div><dt>Telefon</dt><dd><a href="tel:+381000000000">+381 00 000 0000</a></dd></div>
+        <div><dt>Radno vreme</dt><dd>Pon – Čet: 10 – 23h<br>Pet – Sub: 10 – 01h<br>Nedelja: 12 – 22h</dd></div>
+      </dl>
+      <span class="demo-note">Podaci za demo</span>
+      <div class="contact-actions">
+        <a class="btn btn-gold" href="tel:+381000000000">Pozovi</a>
+        <a class="btn btn-ghost" href="https://wolt.com/sr/srb/subotica/restaurant/burger-na-fotelji" target="_blank" rel="noopener">Poruči na Wolt-u</a>
+      </div>
+    </div>
     <div class="reveal">
       <div class="map">
         <iframe title="Mapa — Burger Na Fotelji, Subotica" src="https://maps.google.com/maps?q=Subotica&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
-      <p class="form-note" style="margin-top:1rem">Ulica i broj, 24000 Subotica · <a href="tel:+381000000000">+381 00 000 0000</a> <span class="demo-note">Podaci za demo</span></p>
     </div>
   </div>
 </section>
